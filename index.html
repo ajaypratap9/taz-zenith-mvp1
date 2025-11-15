@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>TAJ ZENITH - Smart Tourism &amp; Civic Engagement</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Top Header -->
+        <header class="app-header">
+            <div class="header-content">
+                <div class="logo">TAJ ZENITH</div>
+                <div class="header-right">
+                    <div class="weather-widget">
+                        <i data-feather="sun" class="weather-icon"></i>
+                        <span class="weather-text">24°C Clear</span>
+                    </div>
+                    <div class="coin-display">
+                        <i data-feather="award" class="coin-icon"></i>
+                        <span class="coin-amount" id="headerCoins">1,250</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content Area -->
+        <main class="main-content" id="mainContent">
+            <!-- Screens will be injected here -->
+        </main>
+
+        <!-- Desktop Sidebar Navigation -->
+        <nav class="sidebar-nav">
+            <div class="nav-item" data-screen="home">
+                <i data-feather="home" class="nav-icon"></i>
+                <span class="nav-label">Home</span>
+            </div>
+            <div class="nav-item" data-screen="map">
+                <i data-feather="map" class="nav-icon"></i>
+                <span class="nav-label">Explore</span>
+            </div>
+            <div class="nav-item nav-item-center" data-screen="chat">
+                <i data-feather="message-circle" class="nav-icon"></i>
+                <span class="nav-label">Taj Guide</span>
+            </div>
+            <div class="nav-item" data-screen="reports">
+                <i data-feather="file-text" class="nav-icon"></i>
+                <span class="nav-label">Reports</span>
+            </div>
+            <div class="nav-item" data-screen="profile">
+                <i data-feather="user" class="nav-icon"></i>
+                <span class="nav-label">Profile</span>
+            </div>
+        </nav>
+
+        <!-- Mobile Bottom Navigation -->
+        <nav class="bottom-nav">
+            <div class="nav-item" data-screen="home">
+                <i data-feather="home" class="nav-icon"></i>
+                <span class="nav-label">Home</span>
+            </div>
+            <div class="nav-item" data-screen="map">
+                <i data-feather="map" class="nav-icon"></i>
+                <span class="nav-label">Explore</span>
+            </div>
+            <div class="nav-item nav-item-center" data-screen="chat">
+                <i data-feather="message-circle" class="nav-icon"></i>
+                <span class="nav-label">Guide</span>
+            </div>
+            <div class="nav-item" data-screen="reports">
+                <i data-feather="file-text" class="nav-icon"></i>
+                <span class="nav-label">Reports</span>
+            </div>
+            <div class="nav-item" data-screen="profile">
+                <i data-feather="user" class="nav-icon"></i>
+                <span class="nav-label">Profile</span>
+            </div>
+        </nav>
+
+        <!-- Modal Container -->
+        <div class="modal" id="modal">
+            <div class="modal-overlay" id="modalOverlay"></div>
+            <div class="modal-content" id="modalContent">
+                <!-- Modal content will be injected here -->
+            </div>
+        </div>
+
+        <!-- Toast Notification -->
+        <div class="toast" id="toast">
+            <span id="toastMessage"></span>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
